@@ -3,8 +3,11 @@
 <p align="center">
   <img src="demo.gif" width="720" alt="QS4 Demo">
 </p>
+<p align="center">
+  <img src="demo2.gif" width="720" alt="QS4 Demo2">
+</p>
 
-This repository contains the source codes and example data used in the study submitted to the *International Journal of Disaster Risk Reduction (IJDRR)*.
+This repository contains the source codes and example data used in the study submitted to the *Water Resources Research (WRR)*.
 
 ---
 
@@ -20,8 +23,8 @@ The Python scripts demonstrate the processing pipeline, including:
 
 ## Current Status
 **Status:** Under review  
-**Submitted to:** *International Journal of Disaster Risk Reduction (IJDRR)*  
-**Submission date:** October 2025  
+**Submitted to:** *Water Resources Research (WRR)*  
+**Submission date:** December 2025  
 
 The content of this repository may be updated after peer review or acceptance.  
 Please note that the current version does not represent the final published work.
