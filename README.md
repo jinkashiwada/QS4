@@ -7,7 +7,6 @@
   <img src="demo2.gif" width="720" alt="QS4 Demo2">
 </p>
 
-This repository contains the source codes and example data used in the study submitted to the *Water Resources Research (WRR)*.
 
 ---
 
@@ -23,8 +22,6 @@ The Python scripts demonstrate the processing pipeline, including:
 
 ## Current Status
 **Status:** Under review  
-**Submitted to:** *Water Resources Research (WRR)*  
-**Submission date:** December 2025  
 
 The content of this repository may be updated after peer review or acceptance.  
 Please note that the current version does not represent the final published work.
@@ -34,7 +31,7 @@ Please note that the current version does not represent the final published work
 ## How to Cite
 If you refer to this work during the review period, please cite it as follows:
 
-> Kashiwada, J. and Nihei, Y. (2025). Evaluation of Water Surface Velocity Distribution Using a Quasi-Static Stabilization Technique for Social Sensing. Manuscript submitted for publication.
+> Kashiwada, J. and Nihei, Y. (2026). Evaluation of Water Surface Velocity Distribution Using a Quasi-Static Stabilization Technique for Social Sensing. Manuscript submitted for publication.
 
 A DOI and formal citation will be added after acceptance.
 
