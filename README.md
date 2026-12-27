@@ -21,19 +21,20 @@ The Python scripts demonstrate the processing pipeline, including:
 ---
 
 ## Current Status
-**Status:** Under review  
+**Status:** Published in *Water* on 29 April 2026  
+**Recognition:** Selected as an **Editor's Choice Article** by *Water*.
 
-The content of this repository may be updated after peer review or acceptance.  
-Please note that the current version does not represent the final published work.
+- [Open-access article (DOI: 10.3390/w18091054)](https://doi.org/10.3390/w18091054)
+- [Tokyo University of Science announcement (22 December 2026)](https://www.tus.ac.jp/today/archive/20261222_8913.html)
+
+The repository contains demonstration scripts and may continue to evolve. The current code is not guaranteed to be identical to the version used in the published study.
 
 ---
 
 ## How to Cite
-If you refer to this work during the review period, please cite it as follows:
+If you use or refer to QS4 in your research, please cite the published article:
 
-> Kashiwada, J. and Nihei, Y. (2026). Evaluation of Water Surface Velocity Distribution Using a Quasi-Static Stabilization Technique for Social Sensing. Manuscript submitted for publication.
-
-A DOI and formal citation will be added after acceptance.
+> Kashiwada, J.; Nihei, Y. Evaluation of Water Surface Velocity Distribution Using a Quasi-Static Stabilization Technique for Social Sensing. *Water* **2026**, *18*(9), 1054. [https://doi.org/10.3390/w18091054](https://doi.org/10.3390/w18091054)
 
 ---
 
