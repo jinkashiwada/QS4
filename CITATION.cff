@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use QS4, please cite this software release and the relevant paper listed in references."
+type: software
+title: "QS4: Quasi-Static Stabilization for Social Sensing"
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/jinkashiwada/QS4"
+# doi: to be added when the software release is archived
+authors:
+  - family-names: Kashiwada
+    given-names: Jin
+    email: jin.kashiwada@rs.tus.ac.jp
+    orcid: "https://orcid.org/0000-0002-9154-8236"
+references:
+  - type: article
+    title: "Evaluation of Water Surface Velocity Distribution Using a Quasi-Static Stabilization Technique for Social Sensing"
+    authors:
+      - family-names: Kashiwada
+        given-names: Jin
+        orcid: "https://orcid.org/0000-0002-9154-8236"
+      - family-names: Nihei
+        given-names: Yasuo
+    journal: Water
+    year: 2026
+    volume: 18
+    issue: 9
+    eid: "1054"
+    doi: "10.3390/w18091054"
+  - type: unpublished
+    title: "ICUS: Image Calibration Guided by Urban Structure for Evaluating Water Surface Velocity from Urban Flood Videos with Insufficient Ground Control Points"
+    authors:
+      - family-names: Kashiwada
+        given-names: Jin
+        orcid: "https://orcid.org/0000-0002-9154-8236"
+    notes: "Manuscript in preparation."
+    # doi: to be added when the article is published

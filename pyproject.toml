@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qs4"
+version = "2.0.0"
+description = "Quasi-static viewpoint stabilization for social sensing"
+authors = [{name = "Jin Kashiwada", email = "jin.kashiwada@rs.tus.ac.jp"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy>=1.26", "opencv-python>=4.8", "av>=14", "scipy>=1.11"]
+
+[project.optional-dependencies]
+roma = ["romav2==2.0.1"]
+sam = ["torch", "torchvision"]
+depth = ["torch", "torchvision"]
+
+[tool.setuptools]
+packages = ["qs4"]
